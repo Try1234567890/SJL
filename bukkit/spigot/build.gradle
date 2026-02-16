@@ -32,6 +32,6 @@ shadowJar {
 }
 
 dependencies {
-    implementation("me.tr.trlogger:logger:2.2.4")
+    implementation("me.tr.trlogger:logger:2.2.5")
     compileOnly("org.spigotmc:spigot-api:1.21.11-R0.1-SNAPSHOT")
 }
